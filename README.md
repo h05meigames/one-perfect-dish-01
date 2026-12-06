@@ -16,4 +16,4 @@ Try make.fun: https://make.fun/r/0ene8b3q
 node main.ts
 ```
 
-The recipe is written to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`) as a single line of at most 1000 characters. Node 22, standard library only, no network.
+The recipe is written to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`) as exactly one single line of at most 1000 characters (1000 included, no trailing newline). Node 22, standard library only, no network.
